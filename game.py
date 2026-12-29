@@ -1,4 +1,4 @@
-#guess the number. 
+# #guess the number. 
 
 
 # import random
@@ -15,7 +15,7 @@
 #         print("Guess Higher")
 
 
-#head or tail
+# #head or tail
 # import random
 # score = 0
 # guess = input("Guess Head or Tail")
